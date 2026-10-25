@@ -43,14 +43,14 @@
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">Unknown</meta>
 		<meta property="schema:genre">Adventure</meta>
-		<meta property="schema:genre">Children's</meta>
+		<meta property="schema:genre">Children’s</meta>
 		<meta property="schema:genre">Fiction</meta>
 		<meta id="collection-1" property="belongs-to-collection">The Hardy Boys</meta>
 		<meta property="collection-type" refines="#collection-1">series</meta>
 		<meta property="group-position" refines="#collection-1">10</meta>
 		<meta property="schema:abstract">A kidnapping leads to a chase of dimond smugglers.</meta>
 		<dc:description>
-			&lt;p&gt;At a party at Chet Morton's farm, the &lt;a href="https://standardebooks.org/collections/the-hardy-boys"&gt;Hardy boys&lt;/a&gt; and their friends are enjoying themselves: hanging out, dancing, eating mountains of food... until a sound by the road prompts Joe to investigate. Minutes later, he's disappeared with little trace. Eager to keep everyone calm, the guests decide it was a practical joke, but Joe's brother, Frank, isn't so sure. Has someone from their past come back for revenge or is this a new foe who has finally outwitted and found the weak point of the famous amateur sleuths?&lt;/p&gt;
+			&lt;p&gt;At a party at Chet Morton’s farm, the &lt;a href="https://standardebooks.org/collections/the-hardy-boys"&gt;Hardy boys&lt;/a&gt; and their friends are enjoying themselves: hanging out, dancing, eating mountains of food … until a sound by the road prompts Joe to investigate. Minutes later, he’s disappeared with little trace. Eager to keep everyone calm, the guests decide it was a practical joke, but Joe’s brother, Frank, isn’t so sure. Has someone from their past come back for revenge or is this a new foe who has finally outwitted and found the weak point of the famous amateur sleuths?&lt;/p&gt;
 			&lt;p&gt;This book was published in 1931 and then rewritten in 1967. This Standard Ebooks edition follows the original 1930 edition.&lt;/p&gt;
 		</dc:description>
 		<dc:language>en-US</dc:language>
