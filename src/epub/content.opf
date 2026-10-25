@@ -30,20 +30,32 @@
 		<meta property="schema:accessibilitySummary">This publication conforms to WCAG 2.2 Level AA.</meta>
 		<dc:title id="title">What Happened at Midnight</dc:title>
 		<meta property="file-as" refines="#title">What Happened at Midnight</meta>
-		<dc:subject id="subject-1">SUBJECT_1</dc:subject>
-		<dc:subject id="subject-2">SUBJECT_2</dc:subject>
+		<dc:subject id="subject-1">Brothers--Juvenile fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
-		<meta property="term" refines="#subject-1">SUBJECT_1_LCSH_ID</meta>
+		<meta property="term" refines="#subject-1">sh2009116961</meta>
+		<dc:subject id="subject-2">Mystery and detective stories</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
-		<meta property="term" refines="#subject-2">SUBJECT_2_LCSH_ID</meta>
-		<meta property="schema:genre">TAG</meta>
-		<meta property="schema:abstract">ABSTRACT</meta>
+		<meta property="term" refines="#subject-2">Unknown</meta>
+		<dc:subject id="subject-3">Robbers and outlaws--Juvenile fiction</dc:subject>
+		<meta property="authority" refines="#subject-3">LCSH</meta>
+		<meta property="term" refines="#subject-3">Unknown</meta>
+		<dc:subject id="subject-4">Hardy Boys (Fictitious characters)--Juvenile fiction</dc:subject>
+		<meta property="authority" refines="#subject-4">LCSH</meta>
+		<meta property="term" refines="#subject-4">Unknown</meta>
+		<meta property="schema:genre">Adventure</meta>
+		<meta property="schema:genre">Children's</meta>
+		<meta property="schema:genre">Fiction</meta>
+		<meta id="collection-1" property="belongs-to-collection">The Hardy Boys</meta>
+		<meta property="collection-type" refines="#collection-1">series</meta>
+		<meta property="group-position" refines="#collection-1">10</meta>
+		<meta property="schema:abstract">A kidnapping leads to a chase of dimond smugglers.</meta>
 		<dc:description>
-			DESCRIPTION
+			<p>At a party at Chet Morton's farm, the <a href="https://standardebooks.org/collections/the-hardy-boys">Hardy boys</a> and their friends are enjoying themselves: hanging out, dancing, eating mountains of food... until a sound by the road prompts Joe to investigate. Minutes later, he's disappeared with little trace. Eager to keep everyone calm, the guests decide it was a practical joke, but Joe's brother, Frank, isn't so sure. Has someone from their past come back for revenge or is this a new foe who has finally outwitted and found the weak point of the famous amateur sleuths?</p>
+			<p>This book was published in 1931 and then rewritten in 1967. This Standard Ebooks edition follows the original 1930 edition.</p>
 		</dc:description>
 		<dc:language>en-US</dc:language>
-		<dc:source>TRANSCRIPTION_URL</dc:source>
-		<dc:source>PAGE_SCANS_URL</dc:source>
+		<dc:source>https://www.fadedpage.com/showbook.php?pid=20241118</dc:source>
+		<dc:source>https://archive.org/details/hardyboyswhathap0000fran</dc:source>
 		<meta property="schema:wordCount">WORD_COUNT</meta>
 		<meta property="schema:educationalLevel">READING_EASE</meta>
 		<link href="https://en.wikipedia.org/wiki/What_Happened_at_Midnight" rel="schema:sameAs"/>
@@ -52,30 +64,27 @@
 		<link href="https://github.com/standardebooks/franklin-w-dixon_what-happened-at-midnight" refines="#vcs-repository" rel="schema:codeRepository"/>
 		<dc:creator id="author">Franklin W. Dixon</dc:creator>
 		<meta property="file-as" refines="#author">Dixon, Franklin W.</meta>
-		<meta property="schema:alternateName" refines="#author">CONTRIBUTOR_FULL_NAME</meta>
 		<link href="https://en.wikipedia.org/wiki/Franklin_W._Dixon" refines="#author" rel="schema:sameAs"/>
 		<link href="https://id.loc.gov/authorities/names/n80125961.html" refines="#author" rel="schema:sameAs"/>
 		<meta property="role" refines="#author" scheme="marc:relators">aut</meta>
-		<dc:contributor id="artist">COVER_ARTIST_NAME</dc:contributor>
-		<meta property="file-as" refines="#artist">COVER_ARTIST_SORT</meta>
-		<link href="COVER_ARTIST_WIKI_URL" refines="#artist" rel="schema:sameAs"/>
-		<link href="COVER_ARTIST_NACOAF_URI" refines="#artist" rel="schema:sameAs"/>
+		<dc:contributor id="artist">Walter S. Rogers</dc:contributor>
+		<meta property="file-as" refines="#artist">Rogers, Walter S.</meta>
+		<meta property="schema:alternateName" refines="#artist">Walter Stanton Rogers</meta>
+		<link href="https://en.wikipedia.org/wiki/Walter_S._Rogers" refines="#artist" rel="schema:sameAs"/>
+		<link href="https://id.loc.gov/authorities/names/no2011171107.html" refines="#artist" rel="schema:sameAs"/>
 		<meta property="role" refines="#artist" scheme="marc:relators">art</meta>
-		<dc:contributor id="transcriber-1">TRANSCRIBER_1_NAME</dc:contributor>
-		<meta property="file-as" refines="#transcriber-1">TRANSCRIBER_1_SORT</meta>
-		<link href="TRANSCRIBER_1_URL" refines="#transcriber-1" rel="schema:url"/>
+		<dc:contributor id="transcriber-1">Al Haines</dc:contributor>
+		<meta property="file-as" refines="#transcriber-1">Haines, Al</meta>
 		<meta property="role" refines="#transcriber-1" scheme="marc:relators">trc</meta>
-		<dc:contributor id="transcriber-2">TRANSCRIBER_2_NAME</dc:contributor>
-		<meta property="file-as" refines="#transcriber-2">TRANSCRIBER_2_SORT</meta>
-		<link href="TRANSCRIBER_2_URL" refines="#transcriber-2" rel="schema:url"/>
+		<dc:contributor id="transcriber-2">Cindy Beyer</dc:contributor>
+		<meta property="file-as" refines="#transcriber-2">Beyer, Cindy</meta>
 		<meta property="role" refines="#transcriber-2" scheme="marc:relators">trc</meta>
-		<dc:contributor id="transcriber-3">Distributed Proofreaders</dc:contributor>
-		<meta property="file-as" refines="#transcriber-3">Distributed Proofreaders</meta>
-		<link href="https://www.pgdp.net/" refines="#transcriber-3" rel="schema:url"/>
+		<dc:contributor id="transcriber-3">Distributed Proofreaders Canada</dc:contributor>
+		<meta property="file-as" refines="#transcriber-3">Distributed Proofreaders Canada</meta>
+		<link href="https://www.pgdpcanada.net/" refines="#transcriber-3" rel="schema:url"/>
 		<meta property="role" refines="#transcriber-3" scheme="marc:relators">trc</meta>
-		<dc:contributor id="producer-1">PRODUCER_NAME</dc:contributor>
-		<meta property="file-as" refines="#producer-1">PRODUCER_SORT</meta>
-		<link href="PRODUCER_URL" refines="#producer-1" rel="schema:url"/>
+		<dc:contributor id="producer-1">Elizabeth Miller-Boldt</dc:contributor>
+		<meta property="file-as" refines="#producer-1">Miller-Boldt, Elizabeth</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">bkp</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">blw</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">cov</meta>
