@@ -2,8 +2,8 @@
 <package xmlns="http://www.idpf.org/2007/opf" dir="ltr" prefix="rdf: http://www.w3.org/1999/02/22-rdf-syntax-ns#" unique-identifier="uid" version="3.0" xml:lang="en-US">
 	<metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
 		<dc:identifier id="uid">https://standardebooks.org/ebooks/franklin-w-dixon/what-happened-at-midnight</dc:identifier>
-		<dc:date>1900-01-01T00:00:00Z</dc:date>
-		<meta property="dcterms:modified">1900-01-01T00:00:00Z</meta>
+		<dc:date>2027-01-01T14:32:34Z</dc:date>
+		<meta property="dcterms:modified">2027-01-01T14:32:34Z</meta>
 		<dc:rights>The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).</dc:rights>
 		<meta property="rdf:type">http://schema.org/Book</meta>
 		<dc:publisher id="publisher">Standard Ebooks</dc:publisher>
@@ -48,16 +48,16 @@
 		<meta id="collection-1" property="belongs-to-collection">The Hardy Boys</meta>
 		<meta property="collection-type" refines="#collection-1">series</meta>
 		<meta property="group-position" refines="#collection-1">10</meta>
-		<meta property="schema:abstract">A kidnapping leads to a chase of dimond smugglers.</meta>
+		<meta property="schema:abstract">A mysterious kidnapping leads to a chase of diamond smugglers.</meta>
 		<dc:description>
-			&lt;p&gt;At a party at Chet Morton’s farm, the &lt;a href="https://standardebooks.org/collections/the-hardy-boys"&gt;Hardy boys&lt;/a&gt; and their friends are enjoying themselves: hanging out, dancing, eating mountains of food … moved to share their spoils with another group of kids not invited to the party, Joe Hardy and a friend go down to offer them some cake. But as the clock strikes midnight, Joe disappears with little trace. Eager to keep everyone calm, the guests decide it was a practical joke, but Frank Hardy isn’t so sure. Has someone from their past come back for revenge or is this a new foe who has finally outwitted and found the weak point of the famous amateur sleuths?&lt;/p&gt;
-			&lt;p&gt;This book was published in 1931 and then rewritten in 1967. This Standard Ebooks edition follows the original 1930 edition.&lt;/p&gt;
+			&lt;p&gt;The &lt;a href="https://standardebooks.org/collections/the-hardy-boys"&gt;Hardy boys&lt;/a&gt; and their friends are enjoying themselves at a party at Chet Morton’s farm: hanging out, dancing, eating mountains of food. Moved to share their spoils with another group of kids not invited to the party, Joe Hardy and a friend go to offer them some cake. But as the clock strikes midnight, Joe disappears without a trace. Eager to keep everyone calm, the guests decide it was a practical joke, but Frank Hardy isn’t so sure. Has someone from their past come back for revenge, or is this a new foe who has finally outwitted the famous amateur sleuths?&lt;/p&gt;
+			&lt;p&gt;This book was first published in 1931 and then rewritten in 1967. This Standard Ebooks edition follows the original 1931 edition.&lt;/p&gt;
 		</dc:description>
 		<dc:language>en-US</dc:language>
 		<dc:source>https://www.fadedpage.com/showbook.php?pid=20241118</dc:source>
 		<dc:source>https://archive.org/details/hardyboyswhathap0000fran</dc:source>
-		<meta property="schema:wordCount">WORD_COUNT</meta>
-		<meta property="schema:educationalLevel">READING_EASE</meta>
+		<meta property="schema:wordCount">43000</meta>
+		<meta property="schema:educationalLevel">84.68</meta>
 		<link href="https://en.wikipedia.org/wiki/What_Happened_at_Midnight" rel="schema:sameAs"/>
 		<meta id="vcs-repository" property="schema:workExample">schema:workExample</meta>
 		<meta property="rdf:type" refines="#vcs-repository">http://schema.org/SoftwareSourceCode</meta>
@@ -91,6 +91,10 @@
 		<meta property="role" refines="#producer-1" scheme="marc:relators">mrk</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">pfr</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">tyg</meta>
+		<dc:contributor id="producer-2">Alex Cabal</dc:contributor>
+		<meta property="file-as" refines="#producer-2">Cabal, Alex</meta>
+		<link href="https://alexcabal.com/" refines="#producer-2" rel="schema:url"/>
+		<meta property="role" refines="#producer-2" scheme="marc:relators">pfr</meta>
 	</metadata>
 	<manifest>
 		<item href="css/core.css" id="core.css" media-type="text/css"/>
